@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Chandra Shekhar Tiwari, B.Tech CSE student.">
+  <title>Chandra Shekhar Tiwari | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="#home">CST<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">☀️</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">B.Tech CSE Student · Second Year</p>
+        <h1>Hello, I'm <span>Chandra Shekhar Tiwari</span></h1>
+        <h2>Aspiring Web Developer</h2>
+        <p class="intro">I enjoy learning programming, exploring new technologies, and building useful projects with code.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore My Projects</a>
+          <a class="button secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="profile-card" aria-label="Chandra Shekhar Tiwari initials">
+        <div class="avatar">CST</div>
+        <h3>Chandra Shekhar Tiwari</h3>
+        <p>Computer Science & Engineering</p>
+        <div class="profile-tags"><span>B.Tech</span><span>2nd Year</span></div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">Get to know me</p>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-card">
+        <p>I am Chandra Shekhar Tiwari, a second-year B.Tech student in Computer Science and Engineering. I am interested in programming and web development. I am continuously improving my technical skills by practising, learning, and creating projects.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">What I work with</p>
+        <h2>My Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">C Programming</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Responsive Design</div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">Things I've been building</p>
+        <h2>My Projects</h2>
+        <p class="section-subtitle">A selection of my practice projects and learning work.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-icon">✓</div>
+          <h3>To-Do List</h3>
+          <p>A simple task manager to add, complete, and remove everyday tasks.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-icon">✕</div>
+          <h3>Tic-Tac-Toe</h3>
+          <p>A classic two-player game with a 3 × 3 board and winner detection.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-icon">＋</div>
+          <h3>Calculator</h3>
+          <p>A clean calculator for performing common arithmetic operations.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-icon">⌂</div>
+          <h3>Hotel Management</h3>
+          <p>A project concept for managing guest details, room bookings, and bills.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-icon">☁</div>
+          <h3>Weather App</h3>
+          <p>A weather dashboard concept to search for a city and view its weather.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow">Let's connect</p>
+          <h2>Contact Me</h2>
+          <p>I'm open to learning, collaborating, and connecting with fellow developers.</p>
+        </div>
+        <div class="contact-details">
+          <p><strong>Email:</strong> <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/" target="_blank" rel="noopener">Add your GitHub profile</a></p>
+          <p class="edit-note">Remember to replace the sample email and GitHub link with your own details.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Chandra Shekhar Tiwari. Built with HTML, CSS & JavaScript.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
